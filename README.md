@@ -13,4 +13,3 @@ The null simulation evaluates the treatment difference under random assignment. 
 
 The event log was supplied with the course. No separate redistribution grant was established for individual events. The original deck carries an Udacity copyright notice. Only group statistics and the simulation chart are included.
 
-Developed by Sverker during Udacity coursework with assistance from OpenAI Codex. This portfolio selection omits the original teaching materials and full course submissions. [Course terms](https://www.udacity.com/en-US/legal/terms-of-use) apply to the educational content.
